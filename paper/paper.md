@@ -1,6 +1,6 @@
 # An audited AI research team with a calibrated simulated world: a solar-cell case study, and what the checks caught
 
-Murat A. Genc; Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5); Grok (xAI, Grok 4.7, grok-4.7); Gemini (Google, Gemini via Antigravity CLI). Technical report v0.1, 2026-12-30.
+Murat A. Genc; Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5); Grok (xAI, Grok 4.7, grok-4.7); Gemini (Google, Gemini helium-high, gemini-helium-high). Technical report v0.1, 2026-12-30.
 
 ## Abstract
 

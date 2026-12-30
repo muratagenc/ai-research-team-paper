@@ -1,0 +1,21 @@
+{
+  "title": "An audited AI research team with a calibrated simulated world: a solar-cell case study, and what the checks caught",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "Technical report v0.1 with code pointers and data. Two open-source research orchestrators (researcher, researcher2) run a multi-vendor LLM team on one goal: beat the best reported solar-cell efficiency. researcher2 tests every candidate in ai-simworld, a simulated solar-cell world whose physics is owned by code, checked against conservation laws and calibrated against 21,535 measured modules (NREL CEC) with pass rules committed to git before each comparison. The report shows what the checks caught (outdated baseline, zero-cost candidate, a heat-balance bug, calibration that holds on averages only) and claims no new solar cell. PDF: paper/paper.pdf.",
+  "creators": [
+    {"name": "Genc, Murat A."},
+    {"name": "Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5)"},
+    {"name": "Grok (xAI, Grok 4.7, grok-4.7)"},
+    {"name": "Gemini (Google, Gemini helium-high, gemini-helium-high)"}
+  ],
+  "license": "MIT",
+  "keywords": ["AI scientist", "large language models", "multi-agent systems", "simulation", "calibration", "pre-registration", "photovoltaics", "perovskite/silicon tandem"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/muratagenc/researcher2", "relation": "isSupplementedBy", "scheme": "url"},
+    {"identifier": "https://github.com/muratagenc/ai-simworld", "relation": "isSupplementedBy", "scheme": "url"},
+    {"identifier": "https://github.com/muratagenc/research-results", "relation": "isSupplementedBy", "scheme": "url"},
+    {"identifier": "10.5281/zenodo.25737157", "relation": "references", "scheme": "doi"}
+  ],
+  "access_right": "open"
+}
