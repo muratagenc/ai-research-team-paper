@@ -46,9 +46,17 @@ Before comparing, we wrote each pass rule into a JSON file and committed it to g
 
 ![Figure 2. Voc temperature coefficient per cell: measured vs world for 498 hold-out modules.](figures/fig2-tempco.svg)
 
-![Figure 3. All pre-registered checks as error divided by its limit; below 1 passes.](figures/fig3-calibration.svg)
+![Figure 3. All pre-registered checks as error divided by its limit (below 1 passes), in the order they were run: world v1 (top six), then checks A-C on fresh samples.](figures/fig3-calibration.svg)
 
 **A post-hoc finding that the pre-registered rule missed.** Figure 2 shows that the Voc check passed on the average, not module by module. The correlation between measured and world values is r = -0.29, the world's spread (0.134 mV/K) is about half the measured spread (0.245 mV/K), and its MAE (0.220 mV/K) is worse than simply predicting the measured median for every module (0.183 mV/K). The world reproduces a typical silicon module; it has no skill at telling modules apart, because its only per-module input is Voc while real differences come from wafer quality, passivation and the Auger/SRH balance it does not model. We kept the PASS as registered and record this limit next to it; future rules will also have to beat the constant-median baseline.
+
+**Fixing the world, and testing the fixes on modules it had never seen.** Each fix below is standard physics or a bug fix, not a fitted parameter, and each was tested on a fresh sample with a pass rule committed before the run; failures stay on record.
+
+- *v1.1: silicon dark current.* The non-radiative part of silicon's dark current now scales like the intrinsic carrier density squared, T^3 exp(-Eg(T)/kT), as in a diffusion-limited diode. Check A (396 fresh modules): median error -0.04 mV/K, relative MAE 7.9 %: PASS. The world now beats the constant predictor, but only barely (MAE 0.161 vs 0.169 mV/K; r = 0.17).
+- *Check B (v1.1, with each module's series resistance from the data), 296 fresh modules:* world 92.8 % vs measured 89.9 %, error +2.85 points: FAIL. Looking for the cause found a bug: light that passed through every junction left the module, while in a real module the encapsulant and backsheet absorb it and it heats the cell.
+- *v1.2: that light now heats the module.* Check C (297 further fresh modules, front reflection 0.05 as in the NOCT check): world 90.4 % vs 89.9 %, median error +0.45 points, MAE 1.30: PASS. Per-module skill is again essentially nil (MAE 1.298 vs 1.306 for the constant predictor; r = 0.15).
+
+The record now holds 5 passes and 2 failures. The world is calibrated on averages, which is what a screening test of design ideas needs, but it cannot rank individual commercial modules.
 
 ## 4. The v1 study: the audit stopped an over-optimistic result
 
@@ -68,11 +76,11 @@ The team's model reached 35.07 % for the candidate against 34.85 % for its basel
 
 ## 6. Discussion
 
-**What the checks caught.** In one night of runs, independent checks caught four kinds of optimism: an outdated baseline and a zero-cost candidate (v1 audit), a world that is too optimistic about heat losses (pre-registered PTC check), and a world that matches the average module but not individual ones (post-hoc look at the data behind a PASS). None of these would show up in a headline efficiency number. The common thread is to decide what counts as success before seeing the result, and then to look at the data behind each verdict anyway.
+**What the checks caught.** In one night of runs, independent checks caught four kinds of optimism: an outdated baseline and a zero-cost candidate (v1 audit), a world that is too optimistic about heat losses (pre-registered PTC checks, which also exposed a heat-balance bug), and a world that matches the average module but not individual ones (post-hoc look at the data behind a PASS). None of these would show up in a headline efficiency number. The common thread is to decide what counts as success before seeing the result, and then to look at the data behind each verdict anyway.
 
-**Limits.** Abstract-level reading only; one goal, one night, one team configuration; the state-of-the-art step can only pick a record that its search retrieved; the solar world leaves out drift-diffusion and transport barriers, photon recycling and luminescent coupling, Urbach tails, Auger/SRH-specific temperature behaviour and degradation; one calibration check fails and one passes only on average; model results are simulation results, not measurements.
+**Limits.** Abstract-level reading only; one goal, one night, one team configuration; the state-of-the-art step can only pick a record that its search retrieved; the solar world leaves out drift-diffusion and transport barriers, photon recycling and luminescent coupling, Urbach tails, Auger/SRH-specific temperature behaviour and degradation; the world is calibrated on averages only (5 passes, 2 failures on record, almost no per-module skill), and only against crystalline-silicon modules, not perovskite or tandem cells; model results are simulation results, not measurements.
 
-**Next.** Add Auger/SRH silicon physics and re-test PTC on a new sample; add a certified-record lookup (efficiency tables) to the state-of-the-art step; calibrate perovskite and tandem behaviour against published J-V data; require calibration rules to beat simple baselines.
+**Next.** Add a certified-record lookup (efficiency tables) to the state-of-the-art step; calibrate perovskite and tandem behaviour against published J-V data; require calibration rules to beat simple baselines.
 
 ## Author contributions and credits
 

@@ -78,13 +78,21 @@ def fig_calibration():
             ("NOCT (median)", abs(n["median_error_C"]) / pre["noct"]["abs_median_error_C"]),
             ("PTC/STC power (MAE)", p["MAE_points"] / pre["ptc-ratio"]["MAE_points"]),
             ("PTC/STC power (median)", abs(p["median_error_points"]) / pre["ptc-ratio"]["abs_median_error_points"])]
-    W, H, L = 640, 330, 190
+    v2 = json.load(open(DATA / "v2-checks.result.json")); v2p = json.load(open(DATA / "v2-checks.prereg.json"))
+    c = json.load(open(DATA / "v3-ptc.result.json")); cp = json.load(open(DATA / "v3-ptc.prereg.json"))["pass_if"]
+    A, B = v2["A_tempco"], v2["B_ptc"]
+    bars += [("A: Voc t.c. v1.1 (rel. MAE)", A["relative_MAE_percent"] / v2p["check_A_tempco"]["pass_if"]["relative_MAE_percent"]),
+             ("A: Voc t.c. v1.1 (median)", abs(A["median_error"]) / v2p["check_A_tempco"]["pass_if"]["abs_median_error_mV_per_K"]),
+             ("B: PTC v1.1 (median)", abs(B["median_error"]) / v2p["check_B_ptc"]["pass_if"]["abs_median_error_points"]),
+             ("C: PTC v1.2 (MAE)", c["MAE"] / cp["MAE_points"]),
+             ("C: PTC v1.2 (median)", abs(c["median_error"]) / cp["abs_median_error_points"])]
+    W, H, L = 640, 470, 200
     out = frame(W, H, "Pre-registered calibration checks: error / limit (below 1 = pass)", "error divided by its pre-registered limit", "", L=L)
     sx, _ = axes(out, W, H, [0, 0.5, 1.0, 1.5], [], 0, 1.5, 0, 1, L=L)
     bh = (H - 40 - 50) / len(bars)
     for i, (name, v) in enumerate(bars):
         y = 40 + i * bh + 4
-        out.append(f'<rect x="{L}" y="{y:.1f}" width="{sx(min(v, 1.5)) - L:.1f}" height="{bh-8:.1f}" fill="{GREEN if v <= 1 else RED}"/>'
+        out.append(f'<rect x="{L}" y="{y:.1f}" width="{max(sx(min(v, 1.5)) - L, 1):.1f}" height="{bh-6:.1f}" fill="{GREEN if v <= 1 else RED}"/>'
                    f'<text x="{L-6}" y="{y + bh/2:.1f}" text-anchor="end">{name}</text>'
                    f'<text x="{sx(min(v, 1.5)) + 4:.1f}" y="{y + bh/2:.1f}">{v:.2f}</text>')
     out.append(f'<line x1="{sx(1):.1f}" y1="40" x2="{sx(1):.1f}" y2="{H-50}" stroke="#333" stroke-dasharray="4 3"/>')
