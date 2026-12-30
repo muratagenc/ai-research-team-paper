@@ -17,6 +17,12 @@ All code, data and run folders are public under the MIT license: [researcher](ht
 
 This report does not claim a new solar cell. Its findings are about the method: what an audited pipeline and a calibrated world catch, and where they still fall short.
 
+### 1.1 What others are working on
+
+*Solar cells.* The perovskite/silicon tandem is the fastest-moving class. The certified record rose from 34.85 % (Version 66 of the efficiency tables [9]) to 35.0 % (Version 67 [11]) and, by company announcement, to 35.5 % (LONGi, certified by ESTI, July 2026 [12]); we have not seen that last value in a published table yet. Industry has moved from record cells toward durability, bankability and full-size modules (for example tandem modules near 27-29 % and degradation below 1 % per year, as claimed by makers [13]), while crystalline silicon itself is pushing back-contact designs toward 28 % and TOPCon dominates production [13]. All-perovskite tandems have a certified value of about 29.2 % (early 2026 [14]); perovskite/organic and perovskite/CIGS tandems are near 27-28 %. Most numbers in this paragraph come from announcements and news reports, not from the tables, which is exactly why the state-of-the-art step needs the tables.
+
+*AI for solar research.* Two lines of work are active. Self-driving laboratories combine robotic fabrication, characterization and Bayesian optimization; recent reviews find them strong at process optimization and reproducible manufacturing windows, and question whether they produce conceptual breakthroughs [15, 16]. LLM agents are newer: OSCAgent designs organic solar-cell acceptor molecules in a multi-agent loop and reports better predicted performance than baselines [17], and TeLLAgent separates planning from tool execution and validated one AI-designed molecule experimentally at 16.4 % [18]. In these systems the test is either a real experiment or a learned property predictor. Our work sits between: a physics simulation that the proposing models cannot change, calibrated against real measurements, with every candidate and every failure reported.
+
 ## 2. Systems
 
 ### 2.1 researcher v1
@@ -64,7 +70,7 @@ Goal: "Find a new high-efficiency solar cell material or device structure, based
 
 The team's model reached 35.07 % for the candidate against 34.85 % for its baseline. The audit, run before anyone saw that number, blocked the run (verdict AUDIT_FAILED):
 
-- **Outdated baseline.** The parameters reproduced the 34.85 % cell from Solar cell efficiency tables Version 66 [9]; the audit reported a newer certified 35.5 % cell (as read by one team member from a 2026 table; we have not verified that figure independently). The candidate would beat the old record, not the current one.
+- **Outdated baseline.** The parameters reproduced the 34.85 % cell from Solar cell efficiency tables Version 66 [9]; the audit reported a newer certified 35.5 % cell; Version 67 of the tables lists 35.0 % [11], and the 35.5 % value matches LONGi's ESTI-certified announcement of July 2026 [12]. The candidate would beat the old record, not the current one.
 - **A cost left at zero.** The skin was given no series resistance, no current loss and no spread, and was applied to both contacts although a surface chlorine treatment mainly reaches one.
 - **Smaller physics problems.** The bottom cell's current exceeded the light window the model let it have, and the top cell emitted to one side only.
 
@@ -98,3 +104,11 @@ Murat A. Genc set the goals and the rules (open source, calibration against real
 8. Y. P. Varshni. Temperature dependence of the energy gap in semiconductors. Physica 34, 149-154 (1967).
 9. M. A. Green et al. Solar cell efficiency tables (Version 66). Prog. Photovolt. 33, 795-810 (2025), doi:10.1002/pip.3919 (as cited by the team's audit).
 10. NREL System Advisor Model, CEC module library, 2019-03-05 (distributed with pvlib 0.16.2).
+11. M. A. Green et al. Solar cell efficiency tables (Version 67). Prog. Photovolt. 34(4) (2026), doi:10.1002/pip.70068.
+12. LONGi. 35.5 %: LONGi once again breaks world record for crystalline silicon-perovskite tandem solar cell efficiency. Company announcement, July 2026. https://www.longi.com/en/news/crystalline-silicon-perovskite-tandem-solar-cell-new-world-efficiency-2026/
+13. pv magazine. Beyond silicon's ceiling: the acceleration of perovskite solar. 26 November 2026. https://www.pv-magazine.com/2026/11/26/beyond-silicons-ceiling-the-acceleration-of-perovskite-solar/
+14. Chinese Academy of Sciences. Research news, 25 March 2026 (all-perovskite tandem, certified 29.22 %). https://english.cas.cn/newsroom/research-news/202603/t20260325_1153768.shtml
+15. From high-efficiency devices to reproducible manufacturing: self-driving laboratories are reshaping perovskite photovoltaics. ACS Energy Lett. (2026), doi:10.1021/acsenergylett.6c01391.
+16. Chen et al. Smart exploration of perovskite photovoltaics: from AI driven discovery to autonomous laboratories. Adv. Energy Mater. (2026), doi:10.1002/aenm.202506803.
+17. OSCAgent: accelerating the discovery of organic solar cells with LLM agents. arXiv:2602.04510 (2026).
+18. TeLLAgent: a dual-agent framework for reliable scientific discovery with tool-enhanced LLMs. Chem. Sci. (2026), doi:10.1039/d5sc09883a.
