@@ -11,3 +11,4 @@ authors:
   - name: "Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5)"
   - name: "Grok (xAI, Grok 4.7, grok-4.7)"
   - name: "Gemini (Google, Gemini helium-high, gemini-helium-high)"
+doi: "10.5281/zenodo.25785655"
