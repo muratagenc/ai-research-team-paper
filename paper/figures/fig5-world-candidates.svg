@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="284" font-family="Helvetica,Arial" font-size="12">
+<text x="340.0" y="20" text-anchor="middle" font-size="14" font-weight="bold">researcher2: every candidate in ai-simworld (STC efficiency)</text>
+<text x="480.0" y="274" text-anchor="middle">efficiency (%)</text>
+<text x="16" y="140.0" transform="rotate(-90 16 140.0)" text-anchor="middle"></text>
+<line x1="300" y1="240" x2="660" y2="240" stroke="#333"/>
+<line x1="300" y1="40" x2="300" y2="240" stroke="#333"/>
+<line x1="296.7" y1="240" x2="296.7" y2="244" stroke="#333"/><text x="296.7" y="257" text-anchor="middle">31</text>
+<line x1="391.2" y1="240" x2="391.2" y2="244" stroke="#333"/><text x="391.2" y="257" text-anchor="middle">32.2</text>
+<line x1="477.9" y1="240" x2="477.9" y2="244" stroke="#333"/><text x="477.9" y="257" text-anchor="middle">33.3</text>
+<line x1="572.4" y1="240" x2="572.4" y2="244" stroke="#333"/><text x="572.4" y="257" text-anchor="middle">34.5</text>
+<line x1="659.1" y1="240" x2="659.1" y2="244" stroke="#333"/><text x="659.1" y="257" text-anchor="middle">35.6</text>
+<rect x="300" y="50" width="184.3" height="22" fill="#9D9D9D"/><text x="294" y="65" text-anchor="end">HTL201:TTA co-assembled hole-selective SAM</text><text x="488.3" y="65">33.38 (NO_EVIDENCE)</text>
+<rect x="300" y="84" width="187.0" height="22" fill="#9D9D9D"/><text x="294" y="99" text-anchor="end">Oxalatoborate (Na[B(C2O4)F2]) bulk additiv</text><text x="491.0" y="99">33.42 (NO_EVIDENCE)</text>
+<rect x="300" y="118" width="160.5" height="22" fill="#9D9D9D"/><text x="294" y="133" text-anchor="end">Mobile-ion density reduction plus photoshu</text><text x="464.5" y="133">33.08 (NO_EVIDENCE)</text>
+<rect x="300" y="152" width="202.4" height="22" fill="#54A24B"/><text x="294" y="167" text-anchor="end">Br-rich halide-inverted surface skin (CsF-</text><text x="506.4" y="167">33.61 (BETTER_IN_WORLD)</text>
+<rect x="300" y="186" width="157.6" height="22" fill="#9D9D9D"/><text x="294" y="201" text-anchor="end">Electron-permeable dipolar n-interlayer re</text><text x="461.6" y="201">33.04 (NO_EVIDENCE)</text>
+<line x1="460.5" y1="40" x2="460.5" y2="240" stroke="#4C78A8" stroke-dasharray="4 3"/><text x="463.5" y="234" fill="#4C78A8">world baseline 33.08</text>
+<line x1="462.1" y1="40" x2="462.1" y2="240" stroke="#F58518" stroke-dasharray="2 2"/>
+<text x="340.0" y="34" text-anchor="middle" fill="#E45756">study verdict: AUDIT_FAILED (no row counts as evidence); axis starts at 31.0 %</text>
+</svg>

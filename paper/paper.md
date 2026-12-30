@@ -4,7 +4,7 @@ Murat A. Genc; Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5); Grok (xAI, 
 
 ## Abstract
 
-<<ABSTRACT>>
+We built two open-source research orchestrators, researcher and researcher2, around a multi-vendor language-model team, and ai-simworld, a library of simulated worlds whose physics belongs to code rather than to the team. We gave them one real goal: find a solar-cell design that beats the best reported efficiency. ai-simworld's solar-cell world was calibrated against 21,535 measured modules with pass rules committed to git before each comparison: five checks passed and two failed, one failure exposed a heat-balance bug, and a post-hoc look showed that the world matches the average module but has almost no skill on individual modules. In the first study, an audit run before any result was shown blocked a candidate that beat an outdated baseline only because one of its costs had been set to zero. In the second, every one of five candidates was run in the calibrated world; one cleared the gain floor by 0.03 points, but the audit failed after the fix round and the baseline was again not the current certified record (33.1 % used, 35.0-35.5 % reported). We claim no new solar cell. The contribution is a method in which every candidate, cost and failure is recorded and checkable, and a list of the specific kinds of optimism it caught.
 
 ## 1. Introduction
 
@@ -78,13 +78,29 @@ The team's model reached 35.07 % for the candidate against 34.85 % for its basel
 
 ## 5. The researcher2 study in ai-simworld
 
-<<V2>>
+Goal: "Find a new high-efficiency solar cell material or device structure, based on the latest published research (2023-2026), that could beat today's best reported power conversion efficiency for its class; test the candidates in the ai-simworld simulated solar-cell world." The team was dtv8 in brainstorm-then-debate mode; its messages were in English (the D8 compact language [3] was switched off in this run). Answers from opus, sonnet, haiku, grok, grok-4.6, gemini, gemini-hydrogen, gemini-carbon and qwen appear in the transcripts.
+
+**Literature and ideas.** The team read 40 abstracts, brainstormed 12 ideas (all kept in the run folder) and proposed 5 candidates, all changes to one perovskite/silicon tandem. The state-of-the-art step chose 33.1 % (a 1.67 eV inverted perovskite top cell on textured silicon heterojunction, Science Advances 2026); the number was verified in the cited abstract. It is not the record: the certified best was 35.0 % in Version 67 of the tables [11] and 35.5 % by announcement [12]. The search had not retrieved the record tables. The novelty search, now with narrow term-pair queries, found no close prior work for the top candidate within the searched sources.
+
+**World test.** The team wrote one world config for the baseline and one for each candidate, with every cost stated. The world (solar.cell v1.2, code hash 91f3d39dc5a761e2) gave 33.08 % for the baseline against the reported 33.1 %, an error of 0.02 points. That agreement is weak evidence: the team chose the baseline parameters (non-radiative loss, resistances, absorption) to reproduce the reported value, so it shows the world can represent that device, not that it predicts it. The gain floor was therefore the minimum, 0.5 points.
+
+| # | Candidate | World efficiency (%) | Gain (points) | Row verdict |
+|---|---|---|---|---|
+| 1 | HTL201:TTA co-assembled hole-selective monolayer | 33.38 | +0.30 | NO_EVIDENCE |
+| 2 | Na[B(C2O4)F2] (oxalatoborate) bulk additive | 33.42 | +0.34 | NO_EVIDENCE |
+| 3 | Mobile-ion reduction + band-gap/thickness/current co-optimisation | 33.08 | +0.00 | NO_EVIDENCE |
+| 4 | Br-rich halide surface skin at the perovskite/C60 contact | 33.61 | +0.53 | BETTER_IN_WORLD |
+| 5 | Dipolar n-interlayer replacing most of the C60, plasma-free SnOx | 33.04 | -0.04 | NO_EVIDENCE |
+
+**Audit.** The audit judged the configs without seeing these numbers, twice. Round 1 found, among other problems, that the baseline was not the best reported device; the configs' own sources cited certified 34.58 % and 34.28 % cells. Round 2, after the team's fix, still found that candidate 5's config described a different mechanism from its name and reduced parasitic absorption across the whole spectrum, although the mechanism only affects blue light, and that candidate 3's config was identical to the baseline because its mechanism (mobile ions) cannot be expressed in the world, so it should be reported as not tested rather than as a zero gain. Verdict: **AUDIT_FAILED**. Candidate 4 (a bromine-rich surface skin) cleared the floor by 0.03 points in the world, but it does not count: its baseline is outdated by about two points and the audit did not pass.
+
+![Figure 5. researcher2: every candidate in ai-simworld (world baseline dashed blue, reported baseline dotted orange).](figures/fig5-world-candidates.svg)
 
 ## 6. Discussion
 
-**What the checks caught.** In one night of runs, independent checks caught four kinds of optimism: an outdated baseline and a zero-cost candidate (v1 audit), a world that is too optimistic about heat losses (pre-registered PTC checks, which also exposed a heat-balance bug), and a world that matches the average module but not individual ones (post-hoc look at the data behind a PASS). None of these would show up in a headline efficiency number. The common thread is to decide what counts as success before seeing the result, and then to look at the data behind each verdict anyway.
+**What the checks caught.** In one night of runs, independent checks caught five kinds of optimism: an outdated baseline and a zero-cost candidate (v1 audit), a world that is too optimistic about heat losses (pre-registered PTC checks, which also exposed a heat-balance bug), and a world that matches the average module but not individual ones (post-hoc look at the data behind a PASS), and configs that describe a different mechanism from the one named, or none at all (v2 audit). None of these would show up in a headline efficiency number. The common thread is to decide what counts as success before seeing the result, and then to look at the data behind each verdict anyway.
 
-**Limits.** Abstract-level reading only; one goal, one night, one team configuration; the state-of-the-art step can only pick a record that its search retrieved; the solar world leaves out drift-diffusion and transport barriers, photon recycling and luminescent coupling, Urbach tails, Auger/SRH-specific temperature behaviour and degradation; the world is calibrated on averages only (5 passes, 2 failures on record, almost no per-module skill), and only against crystalline-silicon modules, not perovskite or tandem cells; model results are simulation results, not measurements.
+**Limits.** Abstract-level reading only; one goal, one night, one team configuration; the state-of-the-art step can only pick a record that its search retrieved, and both studies started from an outdated baseline (fixed in researcher2 after the second study: the plan must now search for the newest certified record); the baseline config is fitted to the reported value, so baseline agreement is not a calibration; the solar world leaves out drift-diffusion and transport barriers, photon recycling and luminescent coupling, Urbach tails, Auger/SRH-specific temperature behaviour and degradation; the world is calibrated on averages only (5 passes, 2 failures on record, almost no per-module skill), and only against crystalline-silicon modules, not perovskite or tandem cells; model results are simulation results, not measurements.
 
 **Next.** Add a certified-record lookup (efficiency tables) to the state-of-the-art step; calibrate perovskite and tandem behaviour against published J-V data; require calibration rules to beat simple baselines.
 

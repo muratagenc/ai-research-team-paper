@@ -135,11 +135,11 @@ def fig_world_candidates():
     base, rep = w.get("baseline_world"), w.get("reported_baseline")
     vals = [v for v in [base, rep] + [r["efficiency"] for r in rows] if v is not None]
     lo, hi = min(vals) - 2, max(vals) + 2
-    W, H, L = 680, 70 + 34 * (len(rows) + 1), 300
+    W, H, L = 680, 80 + 34 * (len(rows) + 1), 300
     out = frame(W, H, "researcher2: every candidate in ai-simworld (STC efficiency)", "efficiency (%)", "", L=L, T=40, B=44)
     sx, _ = axes(out, W, H, [round(lo + i * (hi - lo) / 4, 1) for i in range(5)], [], lo, hi, 0, 1, L=L, T=40, B=44)
     for i, r in enumerate(rows):
-        y = 46 + i * 34
+        y = 50 + i * 34
         col = GREEN if r.get("verdict") == "BETTER_IN_WORLD" else GREY
         out.append(f'<rect x="{L}" y="{y}" width="{sx(r["efficiency"]) - L:.1f}" height="22" fill="{col}"/>'
                    f'<text x="{L-6}" y="{y+15}" text-anchor="end">{r["name"][:42]}</text>'
@@ -149,6 +149,7 @@ def fig_world_candidates():
                    f'<text x="{sx(base)+3:.1f}" y="{H-50}" fill="{BLUE}">world baseline {base:.2f}</text>')
     if rep is not None:
         out.append(f'<line x1="{sx(rep):.1f}" y1="40" x2="{sx(rep):.1f}" y2="{H-44}" stroke="{ORANGE}" stroke-dasharray="2 2"/>')
+    out.append(f'<text x="{W/2}" y="34" text-anchor="middle" fill="{RED}">study verdict: {w.get("verdict")} (no row counts as evidence); axis starts at {lo:.1f} %</text>')
     out.append("</svg>")
     (OUT / "fig5-world-candidates.svg").write_text("\n".join(out))
 

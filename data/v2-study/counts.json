@@ -1,0 +1,9 @@
+{
+ "label": "researcher2 (ai-simworld)",
+ "sources": 40,
+ "ideas": 12,
+ "candidates": 5,
+ "tested": 5,
+ "passed": 0,
+ "note": "all candidates run in the world; audit failed after the fix round, so none counts as evidence"
+}
