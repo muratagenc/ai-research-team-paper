@@ -1,0 +1,103 @@
+[
+ {
+  "rank": 1,
+  "title": "Recombination junction that reflects only a narrow band",
+  "score": 3.8,
+  "authors": [
+   "opus",
+   "grok",
+   "gemini",
+   "gemini-hydrogen"
+  ]
+ },
+ {
+  "rank": 2,
+  "title": "Reflector with a tunable edge that trades photon recycling against luminescent coupling",
+  "score": 3.524,
+  "authors": [
+   "opus"
+  ]
+ },
+ {
+  "rank": 3,
+  "title": "Mismatch-and-bandgap sweep with luminescent coupling as a single optimisation. The sweep covers top-cell Eg (1.60",
+  "score": 3.524,
+  "authors": [
+   "sonnet"
+  ]
+ },
+ {
+  "rank": 4,
+  "title": "Photoshunt-free top cell with a doped, high-mobility electron transport layer",
+  "score": 3.444,
+  "authors": [
+   "opus",
+   "gemini-hydrogen",
+   "grok"
+  ]
+ },
+ {
+  "rank": 5,
+  "title": "Photoshunt-free C60-free contact stack unlocking low-bromine current-matched 2T tandems",
+  "score": 3.286,
+  "authors": [
+   "gemini-carbon"
+  ]
+ },
+ {
+  "rank": 6,
+  "title": "Tunnel-via-perforated dielectric edge-filter interconnect for photon-recycling 2T tandems",
+  "score": 3.238,
+  "authors": [
+   "gemini-carbon"
+  ]
+ },
+ {
+  "rank": 7,
+  "title": "Bromide-free tilted-octahedra pure-iodide WBG perovskite",
+  "score": 3.095,
+  "authors": [
+   "gemini"
+  ]
+ },
+ {
+  "rank": 8,
+  "title": "Thin silicon wafer whose lost infrared current is made up by luminescent coupling",
+  "score": 3.095,
+  "authors": [
+   "opus"
+  ]
+ },
+ {
+  "rank": 9,
+  "title": "Tilt-graded bromide-free wide-gap top cell",
+  "score": 3.083,
+  "authors": [
+   "grok"
+  ]
+ },
+ {
+  "rank": 10,
+  "title": "Thin rear-emitter photonic-trapping silicon subcell co-designed for luminescent coupling and J02 suppression",
+  "score": 3.048,
+  "authors": [
+   "gemini-carbon"
+  ]
+ },
+ {
+  "rank": 11,
+  "title": "Conductive Bragg tunnel interconnect",
+  "score": 3.0,
+  "authors": [
+   "grok"
+  ]
+ },
+ {
+  "rank": 12,
+  "title": "Ultrathin Auger-suppressed photonic-trapping silicon bottom subcell for monolithic 2T perovskite/Si tandems",
+  "score": 2.952,
+  "authors": [
+   "gemini-carbon"
+  ]
+ }
+]

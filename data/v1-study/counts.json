@@ -1,0 +1,9 @@
+{
+ "label": "researcher v1 (team-written model)",
+ "sources": 40,
+ "ideas": 12,
+ "candidates": 5,
+ "tested": 0,
+ "passed": 0,
+ "note": "1 candidate modelled; audit failed, so 0 were run as a test"
+}

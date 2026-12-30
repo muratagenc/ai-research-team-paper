@@ -1,0 +1,242 @@
+[
+ {
+  "sid": "S1",
+  "title": "High-Efficiency Perovskite/Silicon Tandem Solar Cells Based on Wide-Bandgap Perovskite Solar Cells with Unprecedented Fill Factor",
+  "year": 2026,
+  "url": "https://doi.org/10.1007/s40820-025-01959-y"
+ },
+ {
+  "sid": "S2",
+  "title": "TOPCon-based bottom cells for perovskite/silicon tandem solar cells",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.joule.2026.102396"
+ },
+ {
+  "sid": "S3",
+  "title": "Key Challenges for Commercializing Perovskite\u2013Silicon Tandem Solar Cells",
+  "year": 2026,
+  "url": "https://doi.org/10.1002/cey2.70241"
+ },
+ {
+  "sid": "S4",
+  "title": "Self-assembled 1D/3D heterojunction enables all-inorganic perovskite 4-terminal tandem solar cells with 21.54% certified efficiency",
+  "year": 2026,
+  "url": "https://doi.org/10.1038/s41467-026-72099-z"
+ },
+ {
+  "sid": "S5",
+  "title": "Application of Stable and Efficient Wide bandgap Perovskite on Perovskite/Si Tandem Solar Cells",
+  "year": 2026,
+  "url": "https://doi.org/10.25911/aa10-ek86"
+ },
+ {
+  "sid": "S6",
+  "title": "Characterizing Fill Factor Limitations in Perovskite-Silicon Tandem Solar Cells",
+  "year": 2026,
+  "url": "http://arxiv.org/abs/2604.24098v1"
+ },
+ {
+  "sid": "S7",
+  "title": "Recent Advances in Wide\u2010Bandgap Perovskite Solar Cells",
+  "year": 2025,
+  "url": "https://doi.org/10.1002/adma.202418622"
+ },
+ {
+  "sid": "S8",
+  "title": "Achieving 32% Efficiency in Perovskite/Silicon Tandem Solar Cells with Bidentate\u2010Anchored Superwetting Self\u2010Assembled Molecular Layers",
+  "year": 2025,
+  "url": "https://doi.org/10.1002/anie.202502730"
+ },
+ {
+  "sid": "S9",
+  "title": "Highly Efficient Monolithic Perovskite/TOPCon Silicon Tandem Solar Cells Enabled by \u201cHalide Locking\u201d",
+  "year": 2025,
+  "url": "https://doi.org/10.1002/adma.202416150"
+ },
+ {
+  "sid": "S10",
+  "title": "Flexible perovskite/silicon monolithic tandem solar cells approaching 30% efficiency",
+  "year": 2025,
+  "url": "https://doi.org/10.1038/s41467-025-61081-w"
+ },
+ {
+  "sid": "S11",
+  "title": "Top-Down Dual-Interface Carrier Management for Highly Efficient and Stable Perovskite/Silicon Tandem Solar Cells",
+  "year": 2025,
+  "url": "https://doi.org/10.1007/s40820-024-01631-x"
+ },
+ {
+  "sid": "S12",
+  "title": "A Review on Perovskite/Silicon Tandem Solar Cells: Current Status and Future Challenges",
+  "year": 2025,
+  "url": "https://doi.org/10.3390/en18164327"
+ },
+ {
+  "sid": "S13",
+  "title": "60 cm2 perovskite-silicon tandem solar cells with an efficiency of 28.9% by homogeneous passivation",
+  "year": 2025,
+  "url": "https://doi.org/10.1038/s41467-025-63673-y"
+ },
+ {
+  "sid": "S14",
+  "title": "Tailoring nanoscale interfaces for perovskite\u2013perovskite\u2013silicon triple-junction solar cells",
+  "year": 2025,
+  "url": "https://doi.org/10.1038/s41565-025-02015-x"
+ },
+ {
+  "sid": "S15",
+  "title": "Monolithic Perovskite/Perovskite/Silicon Triple-Junction Solar Cells: Fundamentals, Progress, and Prospects",
+  "year": 2025,
+  "url": "https://doi.org/10.1007/s40820-025-01836-8"
+ },
+ {
+  "sid": "S16",
+  "title": "Perovskite\u2010Based Triple\u2010Junction Solar Cells",
+  "year": 2025,
+  "url": "https://doi.org/10.1002/smll.202502526"
+ },
+ {
+  "sid": "S17",
+  "title": "Optimizing energy yield of monolithic perovskite/silicon tandem solar cells in real-world Conditions: The impact of luminescent coupling",
+  "year": 2025,
+  "url": "https://doi.org/10.1016/j.solmat.2025.113730"
+ },
+ {
+  "sid": "S18",
+  "title": "Enhancing Stability and Efficiency in Tandem Perovskite- Silicon Based Solar Cells",
+  "year": 2025,
+  "url": "https://doi.org/10.29070/2vcha632"
+ },
+ {
+  "sid": "S19",
+  "title": "Enhanced charge carrier management for perovskite/silicon tandem solar cells",
+  "year": 2025,
+  "url": "https://doi.org/10.29363/nanoge.hopv.2025.046"
+ },
+ {
+  "sid": "S20",
+  "title": "CsCl seed layer homogenizes co-evaporated perovskite growth for high-efficiency fully textured perovskite-silicon tandem solar cells",
+  "year": 2025,
+  "url": "http://arxiv.org/abs/2511.23004v1"
+ },
+ {
+  "sid": "S21",
+  "title": "Routes for Light Management in Monolithic Perovskite/Silicon Tandem Solar Cells",
+  "year": 2025,
+  "url": "http://arxiv.org/abs/2511.02548v1"
+ },
+ {
+  "sid": "S22",
+  "title": "Origin of the voltage gap and recombination losses in all-perovskite tandem solar cells",
+  "year": 2025,
+  "url": "http://arxiv.org/abs/2510.14204v1"
+ },
+ {
+  "sid": "S23",
+  "title": "Advancements in Photovoltaic Cell Materials: Silicon, Organic, and Perovskite Solar Cells",
+  "year": 2024,
+  "url": "https://doi.org/10.3390/ma17051165"
+ },
+ {
+  "sid": "S24",
+  "title": "Mixed tin-lead perovskites with balanced crystallization and oxidation barrier for all-perovskite tandem solar cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1038/s41467-024-46679-w"
+ },
+ {
+  "sid": "S25",
+  "title": "Surface chemical polishing and passivation minimize non-radiative recombination for all-perovskite tandem solar cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1038/s41467-024-51703-0"
+ },
+ {
+  "sid": "S26",
+  "title": "Solvent engineering for scalable fabrication of perovskite/silicon tandem solar cells in air",
+  "year": 2024,
+  "url": "https://doi.org/10.1038/s41467-024-49351-5"
+ },
+ {
+  "sid": "S27",
+  "title": "Effect of sub-bandgap defects on radiative and non-radiative open-circuit voltage losses in perovskite solar cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1038/s41467-024-45512-8"
+ },
+ {
+  "sid": "S28",
+  "title": "Tailoring perovskite crystallization and interfacial passivation in efficient, fully textured perovskite silicon tandem solar cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1016/j.joule.2024.06.018"
+ },
+ {
+  "sid": "S29",
+  "title": "Advances in Mixed Tin\u2010Lead Narrow\u2010Bandgap Perovskites for Single\u2010Junction and All\u2010Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1002/adma.202314341"
+ },
+ {
+  "sid": "S30",
+  "title": "Triple-junction perovskite\u2013perovskite\u2013silicon solar cells with power conversion efficiency of 24.4%",
+  "year": 2024,
+  "url": "https://doi.org/10.1039/d3ee03687a"
+ },
+ {
+  "sid": "S31",
+  "title": "Optoelectrical Modeling of Perovskite/Perovskite/Silicon Triple\u2010Junction Solar Cells: Toward the Practical Efficiency Potential",
+  "year": 2024,
+  "url": "https://doi.org/10.1002/solr.202300887"
+ },
+ {
+  "sid": "S32",
+  "title": "Four-Terminal Perovskite/Perovskite/Silicon Triple-Junction Tandem Solar Cells with over 30% Power Conversion Efficiency",
+  "year": 2024,
+  "url": "https://doi.org/10.1021/acsenergylett.4c01292"
+ },
+ {
+  "sid": "S33",
+  "title": "Molecular Synergistic Effect for High Efficiency Monolithic Perovskite/Perovskite/Silicon Triple\u2010Junction Tandem Solar Cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1002/aenm.202402491"
+ },
+ {
+  "sid": "S34",
+  "title": "High Open\u2010Circuit Voltage Wide\u2010Bandgap Perovskite Solar Cell with Interface Dipole Layer",
+  "year": 2024,
+  "url": "https://doi.org/10.1002/smll.202404784"
+ },
+ {
+  "sid": "S35",
+  "title": "Overcoming the Open-Circuit Voltage Losses in Narrow Bandgap Perovskites for All-Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1021/acsmaterialslett.4c01699"
+ },
+ {
+  "sid": "S36",
+  "title": "Additive engineering for efficient wide-bandgap perovskite solar cells with low open-circuit voltage losses",
+  "year": 2024,
+  "url": "https://doi.org/10.3389/fchem.2024.1441057"
+ },
+ {
+  "sid": "S37",
+  "title": "Open-circuit voltage deficits in Tin-based perovskite solar cells",
+  "year": 2024,
+  "url": "https://doi.org/10.1088/1361-648x/ad5ad0"
+ },
+ {
+  "sid": "S38",
+  "title": "Diamine Surface Passivation and Post-Annealing Enhance Performance of Silicon-Perovskite Tandem Solar Cells",
+  "year": 2024,
+  "url": "http://arxiv.org/abs/2411.18756v2"
+ },
+ {
+  "sid": "S39",
+  "title": "Interface engineering for high-performance, triple-halide perovskite\u2013silicon tandem solar cells",
+  "year": 2023,
+  "url": "https://doi.org/10.1126/science.adf5872"
+ },
+ {
+  "sid": "S40",
+  "title": "Recent Advances in Wide-Bandgap Organic\u2013Inorganic Halide Perovskite Solar Cells and Tandem Application",
+  "year": 2023,
+  "url": "https://doi.org/10.1007/s40820-023-01040-6"
+ }
+]
